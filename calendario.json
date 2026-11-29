@@ -10,6 +10,17 @@
       "isLiveStream": true,
       "imageUrl": "https://raw.githubusercontent.com/manasesmg2000/live-stream-site/main/calendar_images/evt_1795952400180.jpg?t=1795952404221",
       "updatedAt": "2026-11-29T11:40:05.329Z"
+    },
+    {
+      "id": "evt_1795953564712",
+      "date": "2026-12-02",
+      "time": "19:00",
+      "type": "reunion",
+      "title": "Reunión de jóvenes",
+      "description": "Especial benjs. On",
+      "isLiveStream": false,
+      "imageUrl": "",
+      "updatedAt": "2026-11-29T11:59:25.601Z"
     }
   ]
 }
