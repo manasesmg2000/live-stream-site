@@ -1,3 +1,15 @@
 {
-  "events": []
+  "events": [
+    {
+      "id": "evt_1795952400180",
+      "date": "2026-11-29",
+      "time": "19:29",
+      "type": "culto_especial",
+      "title": "Aniversario pastor",
+      "description": "Hoy hacemos el aniversario 3años del pastor",
+      "isLiveStream": true,
+      "imageUrl": "https://raw.githubusercontent.com/manasesmg2000/live-stream-site/main/calendar_images/evt_1795952400180.jpg?t=1795952404221",
+      "updatedAt": "2026-11-29T11:40:05.329Z"
+    }
+  ]
 }
